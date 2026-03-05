@@ -1,5 +1,5 @@
-# deps
 node_modules/
-
+dist/
 .env
-.lock*.tmp
+.env.local
+*.lock-*.tmp

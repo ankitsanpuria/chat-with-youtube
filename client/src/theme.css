@@ -1,0 +1,293 @@
+/**
+ * Dynamic theme: primary, secondary, tertiary + surface tokens.
+ * Use data-theme on <html> to switch palettes.
+ * Usage: bg-primary-500, text-secondary-700, border-tertiary-300, bg-surface, bg-surface-raised, etc.
+ *
+ * Surface tokens solve bg-white in dark mode:
+ *   surface       – page / body background
+ *   surface-raised – cards, sidebar, header, dropdowns
+ *   surface-overlay – modals, tooltips
+ *   surface-inset  – input backgrounds, search bars
+ */
+
+@theme inline {
+  /* Primary */
+  --color-primary-50: var(--primary-50);
+  --color-primary-100: var(--primary-100);
+  --color-primary-200: var(--primary-200);
+  --color-primary-300: var(--primary-300);
+  --color-primary-400: var(--primary-400);
+  --color-primary-500: var(--primary-500);
+  --color-primary-600: var(--primary-600);
+  --color-primary-700: var(--primary-700);
+  --color-primary-800: var(--primary-800);
+  --color-primary-900: var(--primary-900);
+  --color-primary-950: var(--primary-950);
+  /* Secondary */
+  --color-secondary-50: var(--secondary-50);
+  --color-secondary-100: var(--secondary-100);
+  --color-secondary-200: var(--secondary-200);
+  --color-secondary-300: var(--secondary-300);
+  --color-secondary-400: var(--secondary-400);
+  --color-secondary-500: var(--secondary-500);
+  --color-secondary-600: var(--secondary-600);
+  --color-secondary-700: var(--secondary-700);
+  --color-secondary-800: var(--secondary-800);
+  --color-secondary-900: var(--secondary-900);
+  --color-secondary-950: var(--secondary-950);
+  /* Tertiary */
+  --color-tertiary-50: var(--tertiary-50);
+  --color-tertiary-100: var(--tertiary-100);
+  --color-tertiary-200: var(--tertiary-200);
+  --color-tertiary-300: var(--tertiary-300);
+  --color-tertiary-400: var(--tertiary-400);
+  --color-tertiary-500: var(--tertiary-500);
+  --color-tertiary-600: var(--tertiary-600);
+  --color-tertiary-700: var(--tertiary-700);
+  --color-tertiary-800: var(--tertiary-800);
+  --color-tertiary-900: var(--tertiary-900);
+  --color-tertiary-950: var(--tertiary-950);
+  /* Surface tokens */
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-overlay: var(--surface-overlay);
+  --color-surface-inset: var(--surface-inset);
+}
+
+/* ============================================================
+   LIGHT THEMES
+   ============================================================ */
+
+/* Default (blue primary, slate secondary, violet tertiary) */
+:root,
+[data-theme='default'],
+[data-theme='blue'] {
+  color-scheme: light;
+  --surface: oklch(0.984 0.003 247.858);
+  --surface-raised: oklch(1 0 0);
+  --surface-overlay: oklch(1 0 0);
+  --surface-inset: oklch(0.968 0.007 247.896);
+
+  --primary-50: oklch(0.97 0.014 254.604);
+  --primary-100: oklch(0.932 0.032 255.585);
+  --primary-200: oklch(0.882 0.059 254.128);
+  --primary-300: oklch(0.809 0.105 251.813);
+  --primary-400: oklch(0.707 0.165 254.624);
+  --primary-500: oklch(0.623 0.214 259.815);
+  --primary-600: oklch(0.546 0.245 262.881);
+  --primary-700: oklch(0.488 0.243 264.376);
+  --primary-800: oklch(0.424 0.199 265.638);
+  --primary-900: oklch(0.379 0.146 265.522);
+  --primary-950: oklch(0.282 0.091 267.935);
+
+  --secondary-50: oklch(0.984 0.003 247.858);
+  --secondary-100: oklch(0.968 0.007 247.896);
+  --secondary-200: oklch(0.929 0.013 255.508);
+  --secondary-300: oklch(0.869 0.022 252.894);
+  --secondary-400: oklch(0.704 0.04 256.788);
+  --secondary-500: oklch(0.554 0.046 257.417);
+  --secondary-600: oklch(0.446 0.043 257.281);
+  --secondary-700: oklch(0.372 0.044 257.287);
+  --secondary-800: oklch(0.279 0.041 260.031);
+  --secondary-900: oklch(0.208 0.042 265.755);
+  --secondary-950: oklch(0.129 0.042 264.695);
+
+  --tertiary-50: oklch(0.969 0.016 293.756);
+  --tertiary-100: oklch(0.943 0.029 294.588);
+  --tertiary-200: oklch(0.894 0.057 293.283);
+  --tertiary-300: oklch(0.811 0.111 293.571);
+  --tertiary-400: oklch(0.702 0.183 293.541);
+  --tertiary-500: oklch(0.606 0.25 292.717);
+  --tertiary-600: oklch(0.541 0.281 293.009);
+  --tertiary-700: oklch(0.491 0.27 292.581);
+  --tertiary-800: oklch(0.432 0.232 292.759);
+  --tertiary-900: oklch(0.38 0.189 293.745);
+  --tertiary-950: oklch(0.283 0.141 291.089);
+}
+
+/* Emerald */
+[data-theme='emerald'] {
+  color-scheme: light;
+  --surface: oklch(0.985 0.002 155);
+  --surface-raised: oklch(1 0 0);
+  --surface-overlay: oklch(1 0 0);
+  --surface-inset: oklch(0.968 0.007 155);
+
+  --primary-50: oklch(0.979 0.021 166.113);
+  --primary-100: oklch(0.95 0.052 163.051);
+  --primary-200: oklch(0.905 0.093 164.15);
+  --primary-300: oklch(0.845 0.143 164.978);
+  --primary-400: oklch(0.765 0.177 163.223);
+  --primary-500: oklch(0.696 0.17 162.48);
+  --primary-600: oklch(0.596 0.145 163.225);
+  --primary-700: oklch(0.508 0.118 165.612);
+  --primary-800: oklch(0.432 0.095 166.913);
+  --primary-900: oklch(0.378 0.077 168.94);
+  --primary-950: oklch(0.262 0.051 172.552);
+
+  --secondary-50: oklch(0.985 0.002 247.858);
+  --secondary-100: oklch(0.968 0.007 247.896);
+  --secondary-200: oklch(0.929 0.013 255.508);
+  --secondary-300: oklch(0.869 0.022 252.894);
+  --secondary-400: oklch(0.704 0.04 256.788);
+  --secondary-500: oklch(0.554 0.046 257.417);
+  --secondary-600: oklch(0.446 0.043 257.281);
+  --secondary-700: oklch(0.372 0.044 257.287);
+  --secondary-800: oklch(0.279 0.041 260.031);
+  --secondary-900: oklch(0.208 0.042 265.755);
+  --secondary-950: oklch(0.129 0.042 264.695);
+
+  --tertiary-50: oklch(0.971 0.014 17.38);
+  --tertiary-100: oklch(0.936 0.032 17.717);
+  --tertiary-200: oklch(0.885 0.062 18.334);
+  --tertiary-300: oklch(0.808 0.114 19.571);
+  --tertiary-400: oklch(0.704 0.191 22.216);
+  --tertiary-500: oklch(0.637 0.237 25.331);
+  --tertiary-600: oklch(0.577 0.245 27.325);
+  --tertiary-700: oklch(0.505 0.213 27.518);
+  --tertiary-800: oklch(0.444 0.177 26.899);
+  --tertiary-900: oklch(0.396 0.141 25.723);
+  --tertiary-950: oklch(0.258 0.092 26.042);
+}
+
+/* Rose */
+[data-theme='rose'] {
+  color-scheme: light;
+  --surface: oklch(0.985 0.004 12);
+  --surface-raised: oklch(1 0 0);
+  --surface-overlay: oklch(1 0 0);
+  --surface-inset: oklch(0.968 0.007 12);
+
+  --primary-50: oklch(0.969 0.015 12.422);
+  --primary-100: oklch(0.941 0.03 12.58);
+  --primary-200: oklch(0.892 0.058 10.001);
+  --primary-300: oklch(0.81 0.117 11.638);
+  --primary-400: oklch(0.712 0.194 13.428);
+  --primary-500: oklch(0.645 0.246 16.439);
+  --primary-600: oklch(0.586 0.253 17.585);
+  --primary-700: oklch(0.514 0.222 16.935);
+  --primary-800: oklch(0.455 0.188 13.697);
+  --primary-900: oklch(0.41 0.159 10.272);
+  --primary-950: oklch(0.271 0.105 12.094);
+
+  --secondary-50: oklch(0.985 0.002 247.858);
+  --secondary-100: oklch(0.968 0.007 247.896);
+  --secondary-200: oklch(0.929 0.013 255.508);
+  --secondary-300: oklch(0.869 0.022 252.894);
+  --secondary-400: oklch(0.704 0.04 256.788);
+  --secondary-500: oklch(0.554 0.046 257.417);
+  --secondary-600: oklch(0.446 0.043 257.281);
+  --secondary-700: oklch(0.372 0.044 257.287);
+  --secondary-800: oklch(0.279 0.041 260.031);
+  --secondary-900: oklch(0.208 0.042 265.755);
+  --secondary-950: oklch(0.129 0.042 264.695);
+
+  --tertiary-50: oklch(0.97 0.022 95.277);
+  --tertiary-100: oklch(0.962 0.059 95.617);
+  --tertiary-200: oklch(0.924 0.12 95.746);
+  --tertiary-300: oklch(0.879 0.169 91.605);
+  --tertiary-400: oklch(0.828 0.189 84.429);
+  --tertiary-500: oklch(0.769 0.188 70.08);
+  --tertiary-600: oklch(0.666 0.179 58.318);
+  --tertiary-700: oklch(0.555 0.163 48.998);
+  --tertiary-800: oklch(0.473 0.137 46.201);
+  --tertiary-900: oklch(0.414 0.112 45.904);
+  --tertiary-950: oklch(0.279 0.077 45.635);
+}
+
+/* ============================================================
+   DARK THEMES
+   Secondary scale is inverted: 50 = darkest bg, 950 = lightest text.
+   All bg-secondary-50, text-secondary-900, border-secondary-200, etc.
+   automatically adapt.
+   ============================================================ */
+
+/* Midnight – deep blue-gray dark with blue primary */
+[data-theme='midnight'] {
+  color-scheme: dark;
+  --surface: oklch(0.145 0.014 265);
+  --surface-raised: oklch(0.185 0.014 265);
+  --surface-overlay: oklch(0.21 0.014 265);
+  --surface-inset: oklch(0.125 0.014 265);
+
+  --primary-50: oklch(0.24 0.06 260);
+  --primary-100: oklch(0.28 0.08 260);
+  --primary-200: oklch(0.35 0.12 260);
+  --primary-300: oklch(0.45 0.16 260);
+  --primary-400: oklch(0.58 0.2 260);
+  --primary-500: oklch(0.65 0.22 259);
+  --primary-600: oklch(0.72 0.19 258);
+  --primary-700: oklch(0.79 0.15 257);
+  --primary-800: oklch(0.86 0.1 256);
+  --primary-900: oklch(0.92 0.05 255);
+  --primary-950: oklch(0.96 0.02 255);
+
+  --secondary-50: oklch(0.145 0.014 265);
+  --secondary-100: oklch(0.185 0.014 265);
+  --secondary-200: oklch(0.24 0.016 265);
+  --secondary-300: oklch(0.30 0.016 264);
+  --secondary-400: oklch(0.42 0.02 262);
+  --secondary-500: oklch(0.52 0.02 260);
+  --secondary-600: oklch(0.62 0.018 258);
+  --secondary-700: oklch(0.72 0.014 256);
+  --secondary-800: oklch(0.82 0.01 255);
+  --secondary-900: oklch(0.90 0.005 254);
+  --secondary-950: oklch(0.96 0.003 253);
+
+  --tertiary-50: oklch(0.22 0.04 290);
+  --tertiary-100: oklch(0.26 0.06 290);
+  --tertiary-200: oklch(0.33 0.1 290);
+  --tertiary-300: oklch(0.42 0.14 291);
+  --tertiary-400: oklch(0.54 0.19 292);
+  --tertiary-500: oklch(0.64 0.22 293);
+  --tertiary-600: oklch(0.72 0.18 293);
+  --tertiary-700: oklch(0.80 0.13 294);
+  --tertiary-800: oklch(0.87 0.08 294);
+  --tertiary-900: oklch(0.93 0.04 294);
+  --tertiary-950: oklch(0.97 0.015 294);
+}
+
+/* Nightfall – warm dark with violet/purple primary */
+[data-theme='nightfall'] {
+  color-scheme: dark;
+  --surface: oklch(0.15 0.012 300);
+  --surface-raised: oklch(0.19 0.012 300);
+  --surface-overlay: oklch(0.22 0.012 300);
+  --surface-inset: oklch(0.13 0.012 300);
+
+  --primary-50: oklch(0.24 0.05 295);
+  --primary-100: oklch(0.30 0.08 295);
+  --primary-200: oklch(0.38 0.12 294);
+  --primary-300: oklch(0.48 0.16 293);
+  --primary-400: oklch(0.58 0.21 292);
+  --primary-500: oklch(0.66 0.24 292);
+  --primary-600: oklch(0.74 0.2 291);
+  --primary-700: oklch(0.81 0.15 290);
+  --primary-800: oklch(0.87 0.1 290);
+  --primary-900: oklch(0.93 0.05 290);
+  --primary-950: oklch(0.97 0.02 290);
+
+  --secondary-50: oklch(0.15 0.012 300);
+  --secondary-100: oklch(0.19 0.012 300);
+  --secondary-200: oklch(0.25 0.014 298);
+  --secondary-300: oklch(0.31 0.014 296);
+  --secondary-400: oklch(0.43 0.016 292);
+  --secondary-500: oklch(0.53 0.016 288);
+  --secondary-600: oklch(0.63 0.014 285);
+  --secondary-700: oklch(0.73 0.01 282);
+  --secondary-800: oklch(0.83 0.007 280);
+  --secondary-900: oklch(0.91 0.004 278);
+  --secondary-950: oklch(0.97 0.002 275);
+
+  --tertiary-50: oklch(0.20 0.04 180);
+  --tertiary-100: oklch(0.25 0.06 178);
+  --tertiary-200: oklch(0.32 0.09 175);
+  --tertiary-300: oklch(0.42 0.12 172);
+  --tertiary-400: oklch(0.55 0.14 170);
+  --tertiary-500: oklch(0.66 0.14 168);
+  --tertiary-600: oklch(0.74 0.12 166);
+  --tertiary-700: oklch(0.82 0.09 164);
+  --tertiary-800: oklch(0.88 0.06 162);
+  --tertiary-900: oklch(0.93 0.03 160);
+  --tertiary-950: oklch(0.97 0.015 158);
+}

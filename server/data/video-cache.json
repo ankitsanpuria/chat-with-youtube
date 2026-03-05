@@ -1,0 +1,29 @@
+{
+  "https://www.youtube.com/watch?v=_6mlmRJHxNo": {
+    "platform": "youtube",
+    "type": "video",
+    "id": "_6mlmRJHxNo",
+    "url": "https://www.youtube.com/watch?v=_6mlmRJHxNo",
+    "title": "The Oak Tree — US English accent (TheFableCottage.com)",
+    "description": "Two hikers get stuck in some bad weather, and discover that sometimes the best things in life aren't what we might have originally wished for. A short story with simple language, told in the present tense.\n\nYou can also find this story in French, Italian, Spanish and German at https://www.thefablecottage.com",
+    "author": {
+      "displayName": "The Fable Cottage"
+    },
+    "stats": {
+      "views": 1357391,
+      "likes": 14938,
+      "comments": null,
+      "shares": null
+    },
+    "media": {
+      "type": "video",
+      "duration": 159,
+      "thumbnailUrl": "https://i.ytimg.com/vi_webp/_6mlmRJHxNo/maxresdefault.webp"
+    },
+    "tags": [],
+    "createdAt": "2023-06-14T00:00:00.000Z",
+    "additionalData": {
+      "channelId": "UCh6vBhXZTd0p_r5XIvdmLsA"
+    }
+  }
+}
