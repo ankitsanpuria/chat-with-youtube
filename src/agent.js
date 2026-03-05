@@ -21,12 +21,12 @@ await addVideoToVectorStore(videos[1].data, videos[1].meta.id);
 
 
 // retrieval tool
-const retrievalTool = tool(async ({query}, {configurable: {video_id}}) => {
+const retrievalTool = tool(async ({query}, {configurable: {videoId}}) => {
     console.log("retrieval tool called----------------");
     console.log(query);
-    console.log(video_id);
+    console.log(videoId);
 
-    const retrievedDocs = await vectorStore.similaritySearch(query, 3, (doc) => doc.metadata.videoId === video_id);
+    const retrievedDocs = await vectorStore.similaritySearch(query, 3, {videoId});
 
 
     const serializedDocs = retrievedDocs
@@ -64,7 +64,7 @@ async function getResult(question, videoId){
     const results = await agent.invoke({
         messages: [{ role: "user", content: question }],
     }, {
-        configurable: {thread_id: "1", video_id:videoId}
+        configurable: {thread_id: "1", videoId}
     });
     console.log("results ----- >", results.messages.at(-1)?.content);
     return results.messages.at(-1)?.content;
