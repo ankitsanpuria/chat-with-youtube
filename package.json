@@ -1,6 +1,6 @@
 {
   "name": "rag-saas",
-  "type": "module",
+  "type": "commonjs",
   "scripts": {
     "dev": "bun run --hot src/index.ts"
   },

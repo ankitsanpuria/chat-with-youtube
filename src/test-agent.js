@@ -6,7 +6,7 @@ import { z } from "zod";
 import {createAgent} from "langchain";
 import {ChatOpenAI} from "@langchain/openai";
 import {MemorySaver} from "@langchain/langgraph";
-import { vectorStore, addVideoToVectorStore } from "./embeddings.js";
+import { vectorStore, addVideoToVectorStore } from "./test-embeddings.js";
 
 const videos = [
     {meta: video1Metadata, data: video1Transcript},
